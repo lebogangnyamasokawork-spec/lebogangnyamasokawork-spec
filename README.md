@@ -1,4 +1,4 @@
-# Hey, I'm Kudakwashe! 👋
+# Hey, I'm Kudakwashe! 
 
 ### Welcome to my little corner of GitHub!
 
